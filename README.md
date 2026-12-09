@@ -1,6 +1,8 @@
-# 邵艾伦 × 孙宇晨访谈知识图谱
+# 访谈知识图谱｜Interview Knowledge Graph
 
-把四小时访谈整理成可以沿着主题、概念、时间轴和论证关系阅读的知识库。保留嘉宾观点、整理者的解读、论证辨析和背景来源，方便回到原始材料核对。
+把一场长访谈整理成可以搜索、按主题浏览、沿时间轴回查的知识库。读者可以从一个概念一路找到相关观点和原始出处，不必重新听完整场访谈。
+
+An Obsidian knowledge base and interactive graph for a long-form interview, with timestamps, thematic notes, and source links.
 
 包含 72 个图谱节点、152 条语义关系、64 个概念、26 段时间轴、32 篇深度解读、12 篇辨析、11 张背景研究卡片和 15 张 Canvas。
 
